@@ -1,0 +1,6 @@
+.DS_Store
+*.backup
+storage/*.db
+storage/*.key
+.git
+.gitignore
